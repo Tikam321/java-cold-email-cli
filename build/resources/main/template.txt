@@ -1,0 +1,13 @@
+Hi {{name}},
+
+I am currently work at Samsung as Software Engineer 2 and I am actively looking for new opportunities in the same. {{job_section}}
+
+YOE: 4.5+ Years MNC(Samsung SDS)
+Languages: Java, C++, SQL, TypeScript, JavaScript, Python
+Backend: Spring Boot, Spring Data JPA, QueryDSL, REST APIS, Apache Kafka, Redis, LLM, JWT, OAuth2, JUnit
+Frontend: ReactJS, Redux, Jest, CSS, HTML
+DevOps: CI/CD, Docker, Jenkis, GitHub Actions, AWS
+Collage: IIIT Jabalpur 2021
+
+Best regards,
+Tikam Suvasiya
